@@ -16,7 +16,7 @@ Class: `SearchPacket`
 
 #### Client to server
 
-This packet is still being worked on, more info to follow
+Takes a String, like the search command has a String. The client is required to send a single string with the `WHERE` statement of the SQL query
 
 #### Server to client
 
