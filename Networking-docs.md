@@ -22,6 +22,15 @@ Returns the types of packets relevant to the search result, see below
 
 Identifier: `deltalogger:search_s2c_packet`
 
+### Inspect packet
+
+Identifier: `deltalogger:inspect`
+
+`int 0`: X coordinate
+`int 1`: Y coordinate
+`int 2`: Z coordinate
+`short 3`: Integer limit for transactions
+
 ## Bean packets
 
 ### Placement packet
