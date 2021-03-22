@@ -8,6 +8,8 @@ Class: `SearchPacket`
 
 Takes a String in the same format as the command itself, as the String will be parsed like the search command is
 
+Identifier: `deltalogger:search_c2s_packet`
+
 ##### Code example
 
 C2S
@@ -18,11 +20,14 @@ C2S
 
 Returns the types of packets relevant to the search result, see below
 
+Identifier: `deltalogger:search_s2c_packet`
+
 ## Bean packets
 
 ### Placement packet
 
 Class: `NetworkUtils`
+Identifier: `deltalogger:placement`
 
 A representation of a `Placement` as a packet
 
@@ -37,6 +42,8 @@ A representation of a `Placement` as a packet
 ### Transaction packet
 
 A representation of a `TransactionPos` as a packet
+
+Identifier: `deltalogger:transaction`
 
 `int 0`: X coordinate
 `int 1`: Y coordinate
