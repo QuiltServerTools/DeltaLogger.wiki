@@ -1,23 +1,49 @@
 This page is a list of the packet formats and structures used for communicating between a client with a compatible mod and a server with DeltaLogger.
 
-### Client Status Packet
-
-Class: `CheckClientStatusPacket`
-
-Identifier: `deltalogger:check_client_status`
-
-When a player joins, an empty packet is sent to the client. On the DeltaLogger official client, a packet is sent back to the server with the following format, which the server uses to send a log message.
-
-ID: `0`, content `boolean`
-
 ### Search packet
 
 Class: `SearchPacket`
 
 #### Client to server
 
-Takes a String, like the search command has a String. The client is required to send a single string with the `WHERE` statement of the SQL query
+Takes a String in the same format as the command itself, as the String will be parsed like the search command is
+
+##### Code example
+
+C2S
+
+`buf.writeString("limit:10")`
 
 #### Server to client
 
-This packet is still being worked on, more info to follow
+Returns the types of packets relevant to the search result, see below
+
+## Bean packets
+
+### Placement packet
+
+Class: `NetworkUtils`
+
+A representation of a `Placement` as a packet
+
+`int 0`: X coordinate
+`int 1`: Y coordinate
+`int 2`: Z coordinate
+`byte[] 3`: Representation of the player name as a UTF 8 byte array
+`long 4`: Time, as epoch second
+`byte[] 5`: Block type as a UTF 8 byte array
+`byte[] 6`: BlockState NBT represented as a UTF 8 byte array
+
+### Transaction packet
+
+A representation of a `TransactionPos` as a packet
+
+`int 0`: X coordinate
+`int 1`: Y coordinate
+`int 2`: Z coordinate
+`byte[] 3`: Representation of the player name as a UTF 8 byte array
+`long 4`: Time, as epoch second
+`int 5`: Number of items changed
+`byte[] 6`: Item type represented as a UTF 8 byte array
+
+
