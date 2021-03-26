@@ -43,10 +43,11 @@ A representation of a `Placement` as a packet
 `int 0`: X coordinate
 `int 1`: Y coordinate
 `int 2`: Z coordinate
-`byte[] 3`: Representation of the player name as a UTF 8 byte array
-`long 4`: Time, as epoch second
-`byte[] 5`: Block type as a UTF 8 byte array
-`byte[] 6`: BlockState NBT represented as a UTF 8 byte array
+`boolean 3`: If true, the block was placed
+`byte[] 4`: Representation of the player name as a UTF 8 byte array
+`long 5`: Time, as epoch second
+`byte[] 6`: Block type as a UTF 8 byte array
+`byte[] 7`: BlockState NBT represented as a UTF 8 byte array
 
 ### Transaction packet
 
