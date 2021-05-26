@@ -3,9 +3,7 @@ DeltaLogger support LuckPerms, and here are all the permissions currently used i
 ### General permissions
 
 
-`deltalogger.use` - Allows all permissions except for access to the webui
-
-`deltalogger.read` - Allows all permissions except access to webui and rollbacks
+`deltalogger.all` - Allows all permissions
 
 
 ### Specific permissions
